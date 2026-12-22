@@ -1,10 +1,15 @@
 // WCAG contrast audit for the Blueprint token pairs. Run: node scripts/check-contrast.mjs
-const tokens = {
-  light: { sheet: "F7F5F0", ink: "1C1B18", pencil: "5C594F", redline: "B5341B" },
-  dark: { sheet: "122A47", ink: "F2EFE4", pencil: "B9C3CF", redline: "FF7A55" },
-};
-const lum = (hex) => {
-  const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)
+import fs from "node:fs";
+
+// Read the RGB triplets straight from the stylesheet so the audit can't drift from it.
+const css = fs.readFileSync(new URL("../src/app/(blueprint)/v2/globals.css", import.meta.url), "utf8");
+const block = (selector) =>
+  Object.fromEntries(
+    [...css.split(selector + " {")[1].split("}")[0].matchAll(/--c-(\w+):\s*(\d+) (\d+) (\d+)/g)].map((m) => [m[1], m.slice(2).map(Number)]),
+  );
+const tokens = { light: block(":root"), dark: block(".dark") };
+const lum = (rgb) => {
+  const [r, g, b] = rgb.map((c) => c / 255)
     .map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
   return 0.2126 * r + 0.7152 * g + 0.0722 * b;
 };

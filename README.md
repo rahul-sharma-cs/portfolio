@@ -34,8 +34,9 @@ Other scripts: `npm run build`, `npm run start`, `npm run lint`, `npm run typech
 V1's copy lives in `src/lib/plain.ts`; V2's in `src/lib/data.ts`. Contact links and the résumé path are shared through `siteConfig`.
 
 Everything person-specific lives in `src/lib/data.ts` — projects, skills,
-experience, socials — and mirrors the committed one-page résumé
-(`public/Rahul_Resume.pdf`), which is the source of truth for facts and dates. Adding a project is one object (image optional; `links.github` /
+experience, socials. Most facts and dates match the committed one-page résumé
+(`public/Rahul_Resume.pdf`); a few (Vidya LMS, honors, Dean's List terms) are
+supplied directly and are not on it. Adding a project is one object (image optional; `links.github` /
 `links.live` render as REF links when present).
 Replace `/public/Rahul_Resume.pdf` to update the résumé.
 

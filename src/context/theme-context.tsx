@@ -1,6 +1,6 @@
 "use client";
 
-import React, { createContext, useContext, useCallback, useSyncExternalStore } from "react";
+import React, { createContext, useContext, useCallback, useEffect, useSyncExternalStore } from "react";
 
 type Theme = "light" | "dark";
 
@@ -37,6 +37,13 @@ function applyToggle() {
 
 export default function ThemeContextProvider({ children }: { children: React.ReactNode }) {
   const theme = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+
+  // The theme-color metas follow the OS setting; point them at the sheet colour
+  // of the theme actually showing, so the mobile browser bar matches the toggle.
+  useEffect(() => {
+    const sheet = getComputedStyle(document.documentElement).getPropertyValue("--c-sheet").trim();
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute("content", `rgb(${sheet})`));
+  }, [theme]);
 
   const toggleTheme = useCallback((e?: React.MouseEvent) => {
     const doc = document as Document & {

@@ -5,9 +5,9 @@ import Sheet from "@/components/drafting/sheet";
 import { RuleX } from "@/components/drafting/rule";
 
 const socialRefs = [
-  { label: "GITHUB", handle: "RAHUL-SHARMA-CS", href: siteConfig.socials.github },
-  { label: "LINKEDIN", handle: "RAHULSHARMA-CS", href: siteConfig.socials.linkedin },
-  { label: "X", handle: "RAHULSHARMA_SD", href: siteConfig.socials.twitter },
+  { label: "GITHUB", href: siteConfig.socials.github },
+  { label: "LINKEDIN", href: siteConfig.socials.linkedin },
+  { label: "X", href: siteConfig.socials.twitter },
 ] as const;
 
 export default function Sheet06Contact() {
@@ -40,7 +40,7 @@ export default function Sheet06Contact() {
                   className="group flex min-h-11 items-center gap-3 font-mono text-anno uppercase tracking-[0.14em] text-pencil hover:text-redline"
                 >
                   <span aria-hidden className="h-2 w-px bg-rule group-hover:bg-redline" />
-                  REF: {s.label} — {s.handle} <span aria-hidden>↗</span>
+                  REF: {s.label} — {s.href.split("/").pop()} <span aria-hidden>↗</span>
                 </a>
               </li>
             ))}

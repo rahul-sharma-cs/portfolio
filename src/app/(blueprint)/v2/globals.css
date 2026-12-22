@@ -50,13 +50,6 @@
       linear-gradient(90deg, var(--grid-minor) 1px, transparent 1px);
     background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
   }
-  /* printed-reproduction treatment for project screenshots */
-  .duotone {
-    filter: grayscale(1) contrast(1.06) sepia(0.12);
-  }
-  .dark .duotone {
-    filter: grayscale(1) brightness(0.92) contrast(1.05) sepia(1) hue-rotate(178deg) saturate(0.5);
-  }
   /* Archivo width-axis stretch — hover/focus only, never scroll-bound */
   .stretch-wdth {
     font-variation-settings: "wdth" 100;
