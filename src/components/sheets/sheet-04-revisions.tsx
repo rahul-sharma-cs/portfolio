@@ -62,7 +62,7 @@ export default function Sheet04Revisions() {
             <p className="font-sans text-head-sm font-bold uppercase tracking-tight text-ink">{education.degree}</p>
             <p className="mt-1 text-body-sm text-pencil">{education.school}</p>
             <div className="mt-5">
-              {/* One impression, two cells: the label on the left, the three terms stacked on the
+              {/* One impression, two cells: the label on the left, the terms stacked on the
                   right so a new line lands under the first term, never under the label. On the
                   1024–1279 px band the education box is ~240px wide, so the label drops to the
                   terms' size there; everywhere else it is a step larger. */}
@@ -85,7 +85,7 @@ export default function Sheet04Revisions() {
             <p className="mt-4 font-mono text-anno-sm uppercase tracking-[0.14em] text-pencil">Coursework</p>
             <p className="mt-1 text-body-sm leading-relaxed text-pencil">{education.coursework}</p>
             <p className="mt-4 font-mono text-anno-sm uppercase tracking-[0.14em] text-redline">
-              EXPECTED COMPLETION: {education.expected}
+              DEGREE CONFERRED: {education.conferred}
             </p>
           </div>
         </aside>

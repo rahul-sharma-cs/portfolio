@@ -28,13 +28,13 @@ export const siteConfig = {
   role: "Software Engineer",
   /** Title-block STATUS field + ticker copy. */
   status: "SEEKING FULL-TIME",
-  gradDate: "DEC 2026",
-  current: "TEACHING ASSISTANT — GMU CS",
+  availableFrom: "JAN 2027",
+  current: "GRADUATED DEC 2026 — GMU CS",
   location: "Fairfax, VA",
   email: "rs.rahul1@outlook.com",
   resume: "/Rahul_Resume.pdf",
   description:
-    "Software engineer finishing a CS degree at George Mason in December 2026, previously interning at Airstitch. Available full-time from January 2027.",
+    "Software engineer with a CS degree from George Mason (December 2026), previously interning at Airstitch. Available full-time from January 2027.",
   socials: {
     github: "https://github.com/rahul-sharma-cs",
     linkedin: "https://linkedin.com/in/rahulsharma-cs",
@@ -128,7 +128,7 @@ export type Revision = {
 export const revisions: readonly Revision[] = [
   {
     rev: "E",
-    date: "MAY 2026 — PRESENT",
+    date: "MAY — DEC 2026",
     role: "Undergraduate Teaching Assistant",
     org: "George Mason University",
     approved: "GMU CS",
@@ -162,13 +162,13 @@ export const revisions: readonly Revision[] = [
   },
   {
     rev: "B",
-    date: "JUN 2023 — PRESENT",
+    date: "JUN 2023 — DEC 2026",
     role: "IT Technician, College of Engineering",
     org: "George Mason University",
     approved: "GMU CEC",
     bullets: [
-      "Keep 10–15 computer labs (~30 machines each) at ~95% uptime; Python, Bash, and PowerShell scripts automate imaging and configuration across Windows, macOS, and Linux.",
-      "Support faculty, staff, and graduate assistants; documented fixes cut repeat tickets.",
+      "Kept 10–15 computer labs (~30 machines each) at ~95% uptime; Python, Bash, and PowerShell scripts automated imaging and configuration across Windows, macOS, and Linux.",
+      "Supported faculty, staff, and graduate assistants; documented fixes cut repeat tickets.",
     ],
   },
   {
@@ -185,10 +185,10 @@ export const revisions: readonly Revision[] = [
 export const education = {
   school: "George Mason University",
   degree: "B.S. Computer Science",
-  honors: { title: "Dean's List", terms: "Fall 2023 · Spring 2026 · Summer 2026" },
-  scholarship: "Mason Distinction Scholarship ($72K)",
+  honors: { title: "Dean's List", terms: "Fall 2023 · Spring 2024 · Spring 2026 · Summer 2026 · Fall 2026" },
+  scholarship: "Magna Cum Laude · Mason Distinction Scholarship ($72K)",
   coursework: "Data Structures & Algorithms · Database Systems · Software Engineering · Operating Systems",
-  expected: "DEC 2026",
+  conferred: "DEC 2026",
 } as const;
 
 /** SHT 05 — leader-line annotations beside the bio. */

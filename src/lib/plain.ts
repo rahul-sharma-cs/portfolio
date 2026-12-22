@@ -14,16 +14,16 @@ export type PlainEntry = {
 };
 
 export const plain = {
-  tagline: "Software engineer finishing a B.S. in Computer Science at George Mason.",
+  tagline: "Software engineer with a B.S. in Computer Science from George Mason.",
   intro: [
-    "I graduate from George Mason University in December 2026. I'm in Fairfax, Virginia, and available for full-time roles from January 2027.",
+    "I graduated from George Mason University in December 2026. I'm in Fairfax, Virginia, and available for full-time roles from January 2027.",
   ],
   work: [
     {
       name: "George Mason University",
       href: "https://www.gmu.edu",
-      lead: "Undergraduate Teaching Assistant, since May 2026",
-      body: "Ran weekly office hours and the Piazza forum for 100+ students across two sections of CS 310 Data Structures, helping them debug Java lists, trees, hash tables and graphs. This fall I grade essays and mock-trial work for about 30 students in CS 405 Ethics and Law in Computing, and score the in-class trial.",
+      lead: "Undergraduate Teaching Assistant, May to December 2026",
+      body: "Ran weekly office hours and the Piazza forum for 100+ students across two sections of CS 310 Data Structures, helping them debug Java lists, trees, hash tables and graphs. In the fall I graded essays and mock-trial work for about 30 students in CS 405 Ethics and Law in Computing, and scored the in-class trial.",
     },
     {
       name: "Airstitch",
@@ -61,6 +61,6 @@ export const plain = {
   education: {
     name: "George Mason University",
     lead: "B.S. Computer Science, August 2022 to December 2026",
-    body: "Mason Distinction Scholarship ($72K). Dean's List in Fall 2023, Spring 2026 and Summer 2026.",
+    body: "Magna Cum Laude. Mason Distinction Scholarship ($72K). Dean's List in Fall 2023, Spring 2024, Spring 2026, Summer 2026 and Fall 2026.",
   } satisfies PlainEntry,
 } as const;

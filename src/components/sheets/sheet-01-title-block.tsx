@@ -132,7 +132,7 @@ function HeroContent({ play }: { play: boolean }) {
               conflicts with mount-mode's own initial opacity 0). */}
           <div data-intro className="flex justify-end">
             <Stamp className="mt-3" mode={play ? "mount" : "static"} delay={1.35}>
-              {siteConfig.status} — {siteConfig.gradDate}
+              {siteConfig.status} — {siteConfig.availableFrom}
             </Stamp>
           </div>
         </div>
