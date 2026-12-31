@@ -1,4 +1,5 @@
 import type { StaticImageData } from "next/image";
+import bunnyImg from "../../public/bunny.png";
 import driveImg from "../../public/drive.png";
 import xpenseImg from "../../public/xpense.png";
 
@@ -62,8 +63,8 @@ export const projects: readonly Project[] = [
   {
     id: "drive",
     title: "Drive",
-    date: "JUL — SEP 2026",
-    spec: "A self-hosted file store built around one hard problem: uploading a very large file over a connection that will not stay up. One Go binary serves the API and the React/TypeScript app; bytes travel browser-to-storage over presigned S3 multipart URLs, every confirmed part is durable state in Postgres, and interrupted uploads resume from the last confirmed part. Per-part MD5/ETag checks and ledger reconciliation carried an 11 GiB upload across 1,127 parts; a 220 MiB production round trip verified by SHA-256. Files share over revocable links with optional password, expiry, and download caps; Playwright drives the browser proof.",
+    date: "AUG — SEP 2026",
+    spec: "A file store built around one hard problem: uploading a very large file over a connection that will not stay up. The browser sends parts straight to S3-compatible storage over presigned URLs; the server records each confirmed part in Postgres, so an interrupted upload resumes from the last confirmed part. In a local test, an 11 GiB upload in 1,127 parts arrived intact (SHA-256 match). Solo project: the design and decisions are mine; implementation was AI-assisted with Claude Code.",
     tags: ["Go", "React", "TypeScript", "PostgreSQL", "S3 Multipart", "Docker", "Playwright"],
     architecture: [
       { layer: "UI", label: "React file manager" },
@@ -73,6 +74,34 @@ export const projects: readonly Project[] = [
     ],
     image: { src: driveImg, alt: "Drive — file browser with a multipart upload in flight, per-part progress segments" },
     links: { github: "https://github.com/rahul-sharma-cs/drive", live: "https://drive.rahulsharma-cs.site" },
+  },
+  {
+    id: "citation-checker",
+    title: "Legal Citation Checker",
+    date: "DEC 2026 — PRESENT",
+    spec: "An AI engine that checks a legal document against its sources and shows its proof. Four AI stages label every citation, quotation and key claim with the exact passage behind each label; every decision is logged in PostgreSQL. On our own held-out test set it caught all 30 known errors and passed none as correct; a lawyer has not reviewed that yet. I designed the architecture and directed AI coding agents to build it. Built for practicing immigration attorneys; first real use is being prepared. Private repository.",
+    tags: ["TypeScript", "Node.js", "Claude API", "Rivet", "PostgreSQL", "Playwright", "Docker"],
+    architecture: [
+      { layer: "UI", label: "Upload · live status · report" },
+      { layer: "Engine", label: "Four AI stages, durable workflows" },
+      { layer: "Sources", label: "Uploads first, then a web gate" },
+      { layer: "Log", label: "PostgreSQL audit of every decision" },
+    ],
+  },
+  {
+    id: "bunny",
+    title: "Bunny",
+    date: "MAY — NOV 2026",
+    spec: "A menu bar command surface for coding agents on macOS. Write down a task, hand it to Claude Code or Codex, and answer the agent's questions from the menu bar; a local MCP server lets the agent update tasks itself. Co-built with Nikhil Tirunagiri. I shipped v1.0, released v2.0, and designed and built the v3.0 redesign on my own. Used regularly by about five developers, me included.",
+    tags: ["Swift", "SwiftUI", "AppKit", "MCP", "Claude Code", "Codex"],
+    architecture: [
+      { layer: "Surface", label: "Menu bar panel · SwiftUI + AppKit" },
+      { layer: "Hand-off", label: "Claude Code / Codex child processes" },
+      { layer: "Tools", label: "Local MCP server, loopback only" },
+      { layer: "Store", label: "SwiftData, on the Mac" },
+    ],
+    image: { src: bunnyImg, alt: "Bunny — a note handed off to Claude Code, with the agent's status and reply thread beside the notes list" },
+    links: { github: "https://github.com/NikhilTirunagiri/bunny" },
   },
   {
     id: "vidya-lms",
@@ -105,8 +134,8 @@ export const projects: readonly Project[] = [
 
 /** SHT 03 — Bill of Materials. */
 export const skills = [
-  { item: "001", category: "Languages", spec: "Python · Go · TypeScript · JavaScript · Java · C++ · SQL · Bash · PowerShell" },
-  { item: "002", category: "Frontend", spec: "React · Next.js · Tailwind CSS" },
+  { item: "001", category: "Languages", spec: "Python · Go · TypeScript · JavaScript · Swift · Java · C++ · SQL · Bash · PowerShell" },
+  { item: "002", category: "Frontend", spec: "React · Next.js · Tailwind CSS · SwiftUI" },
   { item: "003", category: "Backend", spec: "REST APIs · FastAPI · Django REST Framework · Node.js" },
   { item: "004", category: "Data & Infra", spec: "PostgreSQL · Redis · S3-compatible storage (AWS S3, Cloudflare R2) · Docker · Linux · Git · CI/CD" },
   { item: "005", category: "Testing", spec: "Playwright · Vitest" },

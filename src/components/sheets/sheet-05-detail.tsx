@@ -16,11 +16,11 @@ export default function Sheet05Detail() {
 
         <div data-prose className="md:col-span-8">
           <p className="max-w-[58ch] text-body-lg leading-[1.75] text-ink">
-            I&apos;m Rahul — a CS graduate of George Mason, previously a software engineer intern at
+            I&apos;m Rahul — a CS graduate of George Mason (B.S. Computer Science, December 2026), previously a software engineer intern at
             Airstitch and founding engineer at TheCollegeTech, where I designed systems and then lived
             with my decisions. I care about
             interfaces that feel considered, backends that don&apos;t fall over, and the space where
-            the two meet.
+            the two meet. I&apos;m looking for full-stack, backend and AI engineering roles.
           </p>
           <p className="mt-5 max-w-[58ch] text-body-lg leading-[1.75] text-pencil">
             I&apos;m usually deep in

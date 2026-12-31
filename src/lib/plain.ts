@@ -16,7 +16,7 @@ export type PlainEntry = {
 export const plain = {
   tagline: "Software engineer with a B.S. in Computer Science from George Mason.",
   intro: [
-    "I graduated from George Mason University in December 2026. I'm in Fairfax, Virginia, and available for full-time roles from January 2027.",
+    "I graduated from George Mason University in December 2026 with a B.S. in Computer Science. I'm in Fairfax, Virginia, looking for full-stack, backend and AI engineering roles, and available from January 2027.",
   ],
   work: [
     {
@@ -41,9 +41,20 @@ export const plain = {
     {
       name: "Drive",
       href: "https://drive.rahulsharma-cs.site",
-      lead: "July to September 2026",
-      body: "File uploads that survive a bad connection. Files go straight from the browser to storage in parts, and each part is checksummed and recorded in Postgres as it lands, so a dropped connection, a closed tab or a killed server loses nothing already sent. Tested on an 11 GiB upload across 1,127 parts. I designed the protocol and architecture; the code was written with AI assistance.",
+      lead: "August to September 2026",
+      body: "Large-file uploads that survive a dropped connection, a closed tab, or a dead server. The browser sends a file in parts straight to object storage, and the server records each confirmed part in Postgres, so an interrupted upload resumes from the last confirmed part. In a local test, an 11 GiB upload in 1,127 parts arrived intact (SHA-256 match). Solo project: the design and decisions are mine; implementation was AI-assisted with Claude Code.",
       tail: { label: "GitHub", href: "https://github.com/rahul-sharma-cs/drive" },
+    },
+    {
+      name: "Legal Citation Checker",
+      lead: "December 2026 to present",
+      body: "An AI engine that checks a legal document against its sources and shows its proof. Four AI stages label every citation, quotation and key claim, with the exact passage behind each label. On our own held-out test set it caught all 30 known errors and passed none as correct; a lawyer has not reviewed that yet. I designed the architecture and directed AI coding agents to build it. Built for practicing immigration attorneys; first real use is being prepared. Private repository.",
+    },
+    {
+      name: "Bunny",
+      href: "https://github.com/NikhilTirunagiri/bunny",
+      lead: "May to November 2026",
+      body: "A macOS menu bar app that hands tasks to coding agents. Write down a task, hand it to Claude Code or Codex, and answer the agent's questions from the menu bar. Co-built with Nikhil Tirunagiri. I shipped v1.0, released v2.0, and designed and built the v3.0 redesign on my own. Used regularly by about five developers, me included.",
     },
     {
       name: "Vidya LMS",
