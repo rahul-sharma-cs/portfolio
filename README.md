@@ -35,8 +35,8 @@ V1's copy lives in `src/lib/plain.ts`; V2's in `src/lib/data.ts`. Contact links 
 
 Everything person-specific lives in `src/lib/data.ts` — projects, skills,
 experience, socials. Most facts and dates match the committed one-page résumé
-(`public/Rahul_Resume.pdf`); a few (Vidya LMS, honors, Dean's List terms) are
-supplied directly and are not on it. Adding a project is one object (image optional; `links.github` /
+(`public/Rahul_Resume.pdf`); some projects and honors are supplied directly
+and are not on it. Adding a project is one object (image optional; `links.github` /
 `links.live` render as REF links when present).
 Replace `/public/Rahul_Resume.pdf` to update the résumé.
 
